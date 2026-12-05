@@ -29,3 +29,10 @@ ap-south-1 (Mumbai)
 build and manage aws infrastructure using IAC
 
 >>>>>>> 1f46b6f (initial project)
+
+
+## Learning progress
+
+day 3: aws foundation and security
+day 4 : git  and github
+
