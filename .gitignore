@@ -1,0 +1,28 @@
+#terraform working directory
+.terraform/
+#terraform state
+*.tfstate
+*.tfstate.*
+
+#terraform crash logs
+crash.log
+crash.*.log
+
+#variable files that may contain secrets
+*.tfvars
+*.tfvars.json
+
+#local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+#senistive files
+*.pem
+*.key
+
+#Editor and os fiels 
+.vscode/
+.DS_store
+
